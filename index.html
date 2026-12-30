@@ -3,8 +3,33 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<meta name="description" content="Draft Interiors - Interior Design Studio" />
-		<title>Draft Interiors</title>
+		<meta name="description" content="Draft Interiors is a Mumbai interior design studio creating thoughtful residential and commercial spaces, modular kitchens, wardrobes and turnkey interiors." />
+		<meta name="robots" content="index, follow" />
+		<link rel="canonical" href="https://draftinterior.com/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Draft Interiors" />
+		<meta property="og:title" content="Draft Interiors | Interior Design Studio in Mumbai" />
+		<meta property="og:description" content="Thoughtful residential and commercial interiors, space planning and turnkey project execution in Mumbai." />
+		<meta property="og:url" content="https://draftinterior.com/" />
+		<meta property="og:image" content="https://draftinterior.com/images/hero-unsplash.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="theme-color" content="#fff8f0" />
+		<title>Interior Designers in Mumbai | Draft Interiors</title>
+		<link rel="icon" type="image/png" href="images/logo.png" />
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "HomeAndConstructionBusiness",
+			"name": "Draft Interiors",
+			"url": "https://draftinterior.com/",
+			"logo": "https://draftinterior.com/images/logo.png",
+			"image": "https://draftinterior.com/images/hero-unsplash.jpg",
+			"description": "Interior design studio offering residential and commercial interiors, modular kitchens, space planning and turnkey project execution.",
+			"foundingDate": "2019",
+			"areaServed": {"@type": "City", "name": "Mumbai"},
+			"telephone": ["+91 97649 27363", "+91 87881 78919"]
+		}
+		</script>
 		<link rel="stylesheet" href="style.css" />
 		<script defer src="index.js" >
 		</script>
@@ -12,13 +37,16 @@
 	<body>
 		<!-- Header -->
 		<header>
-			<nav class="navbar">
-				<h1 class="logo">
+			<nav class="navbar" aria-label="Main navigation">
+				<div class="logo">
 					<a href="#home">
-						<img src="images/logo.png" alt="" />
+						<img src="images/logo.png" alt="Draft Interiors" width="120" height="64" fetchpriority="high">
 					</a>
-				</h1>
-				<ul class="nav-links">
+				</div>
+				<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
+					<span></span><span></span><span></span>
+				</button>
+				<ul class="nav-links" id="primary-navigation">
 					<li><a href="#home">Home</a></li>
 					<li><a href="#about">About Us</a></li>
 					<li><a href="#projects">Projects</a></li>
@@ -32,7 +60,7 @@
 		<main>
 			<section id="home" class="hero">
 				<div class="hero-content">
-					<h2>Transforming Spaces with Passion & Purpose</h2>
+					<h1>Transforming Spaces with Passion &amp; Purpose</h1>
 					<p>Creative, functional, and aesthetic interior design solutions tailored to your needs.</p>
 					<a href="#enquire" class="cta-btn">Contact Us</a>
 				</div>
@@ -41,34 +69,28 @@
 			<section id="services" class="services">
 				<h2>Our Services</h2>
 				<div class="services-grid">
-					<div class="service-card"
-						 style="grid-row: 1/span 3;">
-						<img src="images/e2e.jpg" alt="" />
+					<div class="service-card">
+						<img src="images/e2e.jpg" alt="End-to-end interior design" loading="lazy" decoding="async" />
 						<span>End-to-End Interior Design</span>
 					</div>
-					<div class="service-card"
-						 style="grid-row: 1/span 2">
-						<img src="images/turnkey.jpg" alt="" />
+					<div class="service-card">
+						<img src="images/turnkey.jpg" alt="Turnkey interior project execution" loading="lazy" decoding="async" />
 						<span>Turnkey Project Execution</span>
 					</div>
-					<div class="service-card"
-						 style="grid-row: 1/span 3">
-						<img src="images/kitchen.jpg" alt="" />
+					<div class="service-card">
+						<img src="images/kitchen.jpg" alt="Modular kitchen and wardrobe design" loading="lazy" decoding="async" />
 						<span>Modular Kitchen & Wardrobes</span>
 					</div>
-					<div class="service-card"
-						 style="grid-row: 4/span 2">
-						<img src="images/3d.jpg" alt="" />
+					<div class="service-card">
+						<img src="images/3d.jpg" alt="3D interior design and space planning" loading="lazy" decoding="async" />
 						<span>3D Design & Space Planning</span>
 					</div>
-					<div class="service-card"
-						 style="grid-row: 3/span 3">
-						<img src="images/commercial.jpg" alt="" />
+					<div class="service-card">
+						<img src="images/commercial.jpg" alt="Residential and commercial interior design" loading="lazy" decoding="async" />
 						<span>Residential & Commercial Interiors</span>
 					</div>
-					<div class="service-card"
-						 style="grid-row: 4/span 2">
-						<img src="images/furniture.jpg" alt="" />
+					<div class="service-card">
+						<img src="images/furniture.jpg" alt="Furniture and decor styling" loading="lazy" decoding="async" />
 						<span>Furniture & Decor Styling</span>
 					</div>
 				</div>
@@ -78,19 +100,19 @@
 				<h2>Packages</h2>
 				<div class="package-list">
 					<article class="package">
-						<img src="images/avechenri-NmqPnM4HJEc-unsplash.jpg" alt="" />
+						<img src="images/avechenri-NmqPnM4HJEc-unsplash.jpg" alt="Interior design concept for the basic design package" loading="lazy" decoding="async">
 						<h3>Basic Design Package</h3>
 					</article>
 					<article class="package">
-						<img src="images/spacejoy-XpbtQfr9Skg-unsplash.jpg" alt="" />
+						<img src="images/spacejoy-XpbtQfr9Skg-unsplash.jpg" alt="Interior design concept for the standard interior package" loading="lazy" decoding="async">
 						<h3>Standard Interior Package</h3>
 					</article>
 					<article class="package">
-						<img src="images/clay-banks-fTVsh3XeL5o-unsplash.jpg" alt="" />
+						<img src="images/clay-banks-fTVsh3XeL5o-unsplash.jpg" alt="Interior design concept for the premium turnkey package" loading="lazy" decoding="async">
 						<h3>Premium Turnkey Package</h3>
 					</article>
 					<article class="package">
-						<img src="images/bernd-dittrich-m0B-uK0GNAM-unsplash.jpg" alt="" />
+						<img src="images/bernd-dittrich-m0B-uK0GNAM-unsplash.jpg" alt="Interior design concept for the commercial interior package" loading="lazy" decoding="async">
 						<h3>Commercial Interior Package</h3>
 					</article>
 				</div>
@@ -100,24 +122,17 @@
 			<section id="projects" class="projects">
 				<h2>Our Projects</h2>
 				<div class="project-grid">
-					<div class="project-group">
-						<img src="images/Master bedroom 1.2.jpg" alt="Cozy Bedroom" />
-						<img src="images/living room 1.3.jpg" alt="Luxury Living Room" />
-						<img src="images/Kitchen 1.2 iteration 1.jpg" alt="Modern Kitchen" />
-						<img src="images/main entrance.jpg" alt="Office Interior" />
-					</div>
-					<div class="project-group">
-						<img src="images/Master bedroom 1.2.jpg" alt="Cozy Bedroom" />
-						<img src="images/living room 1.3.jpg" alt="Luxury Living Room" />
-						<img src="images/Kitchen 1.2 iteration 1.jpg" alt="Modern Kitchen" />
-						<img src="images/main entrance.jpg" alt="Office Interior" />
+					<figure class="project-item"><img src="images/Master bedroom 1.2.jpg" alt="Master bedroom interior project" loading="lazy" decoding="async" /><figcaption>Bedroom</figcaption></figure>
+					<figure class="project-item"><img src="images/living room 1.3.jpg" alt="Living room interior project" loading="lazy" decoding="async" /><figcaption>Living room</figcaption></figure>
+					<figure class="project-item"><img src="images/Kitchen 1.2 iteration 1.jpg" alt="Kitchen interior project" loading="lazy" decoding="async" /><figcaption>Kitchen</figcaption></figure>
+					<figure class="project-item"><img src="images/main entrance.jpg" alt="Interior entrance project" loading="lazy" decoding="async" /><figcaption>Entrance</figcaption></figure>
 				</div>
 			</section>
 
 			<!-- Enquiry Form -->
 			<section id="enquire" class="enquiry">
 				<h2>Enquire Now</h2>
-				<form id="enquire-info" method=post>
+				<form id="enquire-info" method="post">
 					<label>Full Name <input type="text" name="name" required></label>
 					<label>Email Address <input type="email" name="email" required></label>
 					<label>Phone Number <input type="tel" name="phone" required></label>
@@ -125,10 +140,10 @@
 					<label>Estimated Budget <input type="text" name="budget"></label>
 					<label>Timeline <input type="text" name="timeline"></label>
 					<label>Tell Us About Your Project<textarea name="message"></textarea></label>
-					<label class="checkbox"><input type="checkbox" required> I agree to receive communications from Draft Interiors.</label>
+					<label class="checkbox"><input type="checkbox" name="consent" value="yes" required> I agree to receive communications from Draft Interiors.</label>
 					<button type="submit" class="cta-btn">Submit</button>
 				</form>
-				<div id="acknowledgement" style="display: none;margin-top: 2em;">
+				<div id="acknowledgement" class="form-message" role="status" aria-live="polite" hidden>
 					<h2>Thank You</h2>
 					<p>Your submission has been received.</p>
 				</div>
@@ -137,17 +152,17 @@
 			<section id="about" class="about">
 				<h2>About Us</h2>
 				<p>
-				Founded in 2019 by Renu Rathore, our vision is to become one of India’s most trusted
-				interior design studios — known for transforming spaces with passion, precision, and purpose.
-				Whether it’s a full renovation or a subtle makeover, we bring creativity and craftsmanship
-				together to deliver spaces that reflect your story.
+				Founded in 2019 by Renu Rathore, Draft Interiors is a Mumbai-based studio creating residential
+				and commercial spaces with passion, precision, and purpose. Whether it’s a full renovation or
+				a subtle makeover, we bring creativity and craftsmanship together to deliver spaces that
+				reflect your story.
 				</p>
 			</section>
 
 		</main>
 		<!-- Footer -->
 		<footer>
-			<p>&copy; 2025 Draft Interiors | +91 97649 27363 | +91 87881 78919</p>
+			<p>&copy; 2026 Draft Interiors | <a href="tel:+919764927363">+91 97649 27363</a> | <a href="tel:+918788178919">+91 87881 78919</a></p>
 			<small>Your data is safe and will never be shared.</small>
 		</footer>
 	</body>
