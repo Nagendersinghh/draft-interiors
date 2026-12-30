@@ -18,11 +18,13 @@ if (menuToggle && navigation) {
 		menuToggle.setAttribute("aria-expanded", String(!isOpen));
 		menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
 		navigation.classList.toggle("is-open", !isOpen);
+		siteHeader.classList.toggle("menu-open", !isOpen);
 	});
 
 	navigation.querySelectorAll("a").forEach(link => {
 		link.addEventListener("click", () => {
 			navigation.classList.remove("is-open");
+			siteHeader.classList.remove("menu-open");
 			menuToggle.setAttribute("aria-expanded", "false");
 			menuToggle.setAttribute("aria-label", "Open navigation menu");
 		});
@@ -31,6 +33,7 @@ if (menuToggle && navigation) {
 	document.addEventListener("keydown", event => {
 		if (event.key === "Escape") {
 			navigation.classList.remove("is-open");
+			siteHeader.classList.remove("menu-open");
 			menuToggle.setAttribute("aria-expanded", "false");
 			menuToggle.setAttribute("aria-label", "Open navigation menu");
 			menuToggle.focus();
