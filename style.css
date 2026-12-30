@@ -28,10 +28,11 @@ section { scroll-margin-top: 84px; }
 header {
 	position: fixed; top: 0; left: 0; right: 0; z-index: 10;
 	background: transparent; box-shadow: none;
+	padding-top: env(safe-area-inset-top);
 	transition: background .4s ease, box-shadow .4s ease;
 }
 header::before {
-	content: ""; position: absolute; inset: 0 0 auto; height: 142px;
+	content: ""; position: absolute; inset: 0 0 auto; height: calc(142px + env(safe-area-inset-top));
 	background: var(--header-hero-blend); pointer-events: none;
 	transition: opacity .4s ease;
 }
@@ -40,7 +41,7 @@ header.is-scrolled {
 }
 header.is-scrolled::before { opacity: 0; }
 header.menu-open::before {
-	height: 440px;
+	height: calc(440px + env(safe-area-inset-top));
 	background: linear-gradient(to bottom, rgba(25, 21, 17, .82) 0%, rgba(25, 21, 17, .72) 72%, rgba(25, 21, 17, .58) 100%);
 	backdrop-filter: blur(10px);
 	-webkit-backdrop-filter: blur(10px);
