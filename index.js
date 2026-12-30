@@ -5,8 +5,11 @@ const navigation = document.querySelector("#primary-navigation");
 const siteHeader = document.querySelector("header");
 
 if (siteHeader) {
+	const themeColor = document.querySelector('meta[name="theme-color"]');
 	const updateHeaderSurface = () => {
-		siteHeader.classList.toggle("is-scrolled", window.scrollY > 24);
+		const isScrolled = window.scrollY > 24;
+		siteHeader.classList.toggle("is-scrolled", isScrolled);
+		if (themeColor) themeColor.setAttribute("content", isScrolled ? "#fff8f0" : "#211d16");
 	};
 	updateHeaderSurface();
 	window.addEventListener("scroll", updateHeaderSurface, { passive: true });
