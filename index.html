@@ -40,7 +40,8 @@
 			<nav class="navbar" aria-label="Main navigation">
 				<div class="logo">
 					<a href="#home">
-						<img src="images/logo.png" alt="Draft Interiors" width="120" height="64" fetchpriority="high">
+						<img class="logo-hero" src="images/logo-hero.png" alt="Draft Interiors" width="120" height="120" fetchpriority="high">
+						<img class="logo-scrolled" src="images/logo.png" alt="" aria-hidden="true" width="120" height="120">
 					</a>
 				</div>
 				<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
@@ -168,6 +169,7 @@
 							<label class="message-field">Tell Us About Your Project<textarea name="message" placeholder="A few details about your space and what you have in mind..."></textarea></label>
 							<label class="checkbox"><input type="checkbox" name="consent" value="yes" required aria-describedby="consent-error"> <span>I agree to receive communications from Draft Interiors.</span></label>
 							<span class="field-error consent-error" id="consent-error"></span>
+							<div id="submission-error" class="submission-error" role="alert" aria-live="polite" hidden></div>
 							<button type="submit" class="cta-btn">Send Enquiry <span aria-hidden="true">→</span></button>
 						</form>
 					</div>

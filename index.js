@@ -2,6 +2,15 @@ const form = document.querySelector("#enquire-info");
 const acknowledgement = document.querySelector("#acknowledgement");
 const menuToggle = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-navigation");
+const siteHeader = document.querySelector("header");
+
+if (siteHeader) {
+	const updateHeaderSurface = () => {
+		siteHeader.classList.toggle("is-scrolled", window.scrollY > 24);
+	};
+	updateHeaderSurface();
+	window.addEventListener("scroll", updateHeaderSurface, { passive: true });
+}
 
 if (menuToggle && navigation) {
 	menuToggle.addEventListener("click", () => {
@@ -31,6 +40,7 @@ if (menuToggle && navigation) {
 
 if (form) {
 	const acknowledgement = document.querySelector("#acknowledgement");
+	const submissionError = document.querySelector("#submission-error");
 	const submitButton = form.querySelector('button[type="submit"]');
 	const requiredFields = [
 		{ name: "name", message: "Please enter your name." },
@@ -60,6 +70,8 @@ if (form) {
 		acknowledgement.hidden = true;
 		acknowledgement.textContent = "";
 		acknowledgement.removeAttribute("data-error");
+		submissionError.hidden = true;
+		submissionError.textContent = "";
 	}
 
 	form.querySelectorAll("input, select, textarea").forEach(field => {
@@ -96,7 +108,7 @@ if (form) {
 		try {
 			// Replace "redacted" with the existing FormSubmit key when publishing.
 			const formEndpoint = "https://formsubmit.co/ajax/d0ddb6224e25de5049d4306cd64eaa5f";
-            const response = await fetch(formEndpoint, {
+			const response = await fetch(formEndpoint, {
 				method: "POST",
 				headers: {
 					"Content-Type": "application/json",
@@ -120,10 +132,8 @@ if (form) {
 			acknowledgement.focus();
 		} catch (error) {
 			console.error("Enquiry form submission error:", error);
-			acknowledgement.textContent = "Sorry, we couldn't send your enquiry just now. Your details are still here—please try again.";
-			acknowledgement.dataset.error = "true";
-			acknowledgement.hidden = false;
-			acknowledgement.setAttribute("role", "alert");
+			submissionError.textContent = "We couldn’t send your enquiry. Please try again in a moment.";
+			submissionError.hidden = false;
 		} finally {
 			submitButton.disabled = false;
 			submitButton.removeAttribute("aria-busy");
