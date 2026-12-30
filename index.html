@@ -140,22 +140,39 @@
 
 			<!-- Enquiry Form -->
 			<section id="enquire" class="enquiry">
-				<h2>Enquire Now</h2>
-				<form id="enquire-info" method="post">
-					<label>Full Name <input type="text" name="name" required></label>
-					<label>Email Address <input type="email" name="email" required></label>
-					<label>Phone Number <input type="tel" name="phone" required></label>
-					<label>Project Type <input type="text" name="project"></label>
-					<label>Estimated Budget <input type="text" name="budget"></label>
-					<label>Timeline <input type="text" name="timeline"></label>
-					<label>Tell Us About Your Project<textarea name="message"></textarea></label>
-					<label class="checkbox"><input type="checkbox" name="consent" value="yes" required> I agree to receive communications from Draft Interiors.</label>
-					<button type="submit" class="cta-btn">Submit</button>
-				</form>
-				<div id="acknowledgement" class="form-message" role="status" aria-live="polite" hidden>
-					<h2>Thank You</h2>
-					<p>Your submission has been received.</p>
+				<div class="enquiry-layout">
+					<div class="enquiry-intro">
+						<p class="enquiry-kicker">LET'S TALK ABOUT YOUR SPACE</p>
+						<h2>Have a project in mind?</h2>
+						<p>Tell us a little about what you're looking to create. We'll take it from there.</p>
+					</div>
+					<div class="enquiry-panel">
+						<form id="enquire-info" class="enquiry-form" method="post" novalidate>
+							<label>Full Name <input type="text" name="name" autocomplete="name" placeholder="Your name" required aria-describedby="name-error"><span class="field-error" id="name-error"></span></label>
+							<label>Email Address <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error"><span class="field-error" id="email-error"></span></label>
+							<label>Phone Number <input type="tel" name="phone" autocomplete="tel" placeholder="Your phone number" required aria-describedby="phone-error"><span class="field-error" id="phone-error"></span></label>
+							<label>Project Type <input type="text" name="project" placeholder="e.g. Home, kitchen, office"></label>
+							<label>Estimated Budget (₹)
+								<select name="budget" aria-label="Estimated Budget">
+									<option value="" selected>Choose a range (optional)</option>
+									<option value="Below ₹5 lakh">Below ₹5 lakh</option>
+									<option value="₹5–10 lakh">₹5–10 lakh</option>
+									<option value="₹10–20 lakh">₹10–20 lakh</option>
+									<option value="₹20–35 lakh">₹20–35 lakh</option>
+									<option value="₹35–50 lakh">₹35–50 lakh</option>
+									<option value="₹50 lakh+">₹50 lakh+</option>
+									<option value="Not sure yet">Not sure yet</option>
+								</select>
+							</label>
+							<label>Timeline <input type="text" name="timeline" placeholder="When would you like to begin?"></label>
+							<label class="message-field">Tell Us About Your Project<textarea name="message" placeholder="A few details about your space and what you have in mind..."></textarea></label>
+							<label class="checkbox"><input type="checkbox" name="consent" value="yes" required aria-describedby="consent-error"> <span>I agree to receive communications from Draft Interiors.</span></label>
+							<span class="field-error consent-error" id="consent-error"></span>
+							<button type="submit" class="cta-btn">Send Enquiry <span aria-hidden="true">→</span></button>
+						</form>
+					</div>
 				</div>
+				<div id="acknowledgement" class="form-message" role="status" aria-live="polite" tabindex="-1" hidden></div>
 			</section>
 
 			<section id="about" class="about">
